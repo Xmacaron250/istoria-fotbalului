@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Istoria fotbalului</title>
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
+<link rel="icon" type="image/x-icon" href="img/favicon.ico">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <img src="img/logo.png" alt="" width="36" height="36"><b>Istoria fotbalului</b>
+  <span id="pos">1 / 8</span>
+  <button id="theme" type="button" aria-label="Schimbă tema">Temă</button>
+</header>
+
+<main class="deck" id="deck">
+
+<section class="slide hero" data-title="Start">
+  <img class="big" src="img/logo.png" alt="Sigla proiectului" width="180" height="180">
+  <h1>Istoria fotbalului</h1>
+  <p>De la cuju, în China antică, la 48 de echipe la o Cupă Mondială.</p>
+  <div class="counters">
+    <div><b data-to="2200">0</b><span>de ani de istorie</span></div>
+    <div><b data-to="22">0</b><span>Cupe Mondiale până în 2022</span></div>
+    <div><b data-to="211">0</b><span>federații în FIFA</span></div>
+  </div>
+</section>
+
+<section class="slide" data-title="Cronologie">
+  <h2>Cronologie</h2>
+  <div class="tools"><div class="chips" id="chips"></div>
+  <input id="search" type="search" placeholder="Caută (ex: FIFA)" aria-label="Caută în cronologie"></div>
+  <p id="empty" class="note" hidden>Niciun eveniment găsit.</p>
+  <ol class="timeline scroll" id="timeline"></ol>
+</section>
+
+<section class="slide" data-title="Cupe Mondiale">
+  <h2>Cupele Mondiale</h2>
+  <div class="tools"><input id="wcsearch" type="search" placeholder="Caută țara (ex: Brazilia)" aria-label="Caută țară">
+  <span class="note">Apasă pe o coloană ca să sortezi.</span></div>
+  <div class="scroll"><table id="wc"><thead><tr>
+    <th data-k="y" tabindex="0">An</th><th data-k="host" tabindex="0">Gazdă</th><th data-k="w" tabindex="0">Campioană</th><th data-k="r" tabindex="0">Finalistă</th><th>Scor</th>
+  </tr></thead><tbody></tbody></table></div>
+  <p class="note">* 1950 a fost o rundă finală, nu o finală propriu-zisă. d.l.d. = după loviturile de departajare.</p>
+</section>
+
+<section class="slide" data-title="Titluri">
+  <h2>Titluri mondiale pe țară</h2>
+  <div id="bars" class="bars"></div>
+  <p class="note">Germania include titlurile din perioada RFG.</p>
+</section>
+
+<section class="slide" data-title="Personalități">
+  <h2>Personalități</h2>
+  <div class="tools"><div class="chips" id="pchips"></div>
+  <input id="psearch" type="search" placeholder="Caută (ex: Ronaldo, Brazilia)" aria-label="Caută personalități"></div>
+  <p class="note" id="pcount"></p>
+  <div class="people scroll" id="people"></div>
+</section>
+
+<section class="slide" data-title="România și Moldova">
+  <h2>România și Moldova</h2>
+  <ol class="timeline" id="local"></ol>
+  <div class="people" id="localpeople"></div>
+</section>
+
+<section class="slide" data-title="Quiz">
+  <h2>Testează-te</h2>
+  <div class="quiz" id="quizbox" aria-live="polite"></div>
+</section>
+
+<section class="slide end" data-title="Final">
+  <h2>Ce rămâne</h2>
+  <ul class="takeaways">
+    <li>Fotbalul vine din jocuri străvechi, dar regulile moderne s-au scris la Londra, în 1863.</li>
+    <li>FIFA (1904) a făcut posibilă Cupa Mondială, începută în 1930.</li>
+    <li>Brazilia are cele mai multe titluri mondiale, cinci.</li>
+    <li>România și Moldova au momente mari: Sevilla 1986, SUA 1994, Bernabéu 2021.</li>
+  </ul>
+  <p class="note">Proiect la Programare web. Date orientative, verifică-le în Wikipedia, FIFA și UEFA.</p>
+</section>
+
+</main>
+
+<nav class="ctrl" aria-label="Navigare slide-uri">
+  <button id="prev" type="button" aria-label="Slide-ul anterior">&larr;</button>
+  <div class="dots" id="dots"></div>
+  <button id="next" type="button" aria-label="Slide-ul următor">&rarr;</button>
+</nav>
+<script src="js/script.js"></script>
+</body>
+</html>
